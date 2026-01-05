@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard de Produção</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Dashboard de Produção</h1>
+
+    <div class="form">
+      <input type="date" id="date">
+      <input type="number" id="goal" placeholder="Meta">
+      <input type="number" id="done" placeholder="Realizado">
+      <button id="addBtn">Registrar</button>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Data</th>
+          <th>Meta</th>
+          <th>Realizado</th>
+          <th>Diferença</th>
+          <th>Ações</th>
+        </tr>
+      </thead>
+		<div class="filters">
+		<input type="date" id="startDate">
+		<input type="date" id="endDate">
+		<button onclick="applyFilter()">Filtrar</button>
+		</div>
+
+      <tbody id="tableBody"></tbody>
+    </table>
+	<canvas id="productionChart"></canvas>
+
+
+    <div class="totals">
+      <p>Total Meta: <span id="totalGoal">0</span></p>
+      <p>Total Realizado: <span id="totalDone">0</span></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</body>
+</html>
